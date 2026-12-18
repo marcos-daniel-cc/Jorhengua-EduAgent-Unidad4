@@ -1,0 +1,6 @@
+# Copiar este archivo a .env y completar localmente.
+GEMINI_API_KEY=
+GEMINI_MODEL=gemini-3.1-flash-lite
+LANGSMITH_API_KEY=
+LANGSMITH_TRACING=true
+LANGSMITH_PROJECT=Jorhengua-EduAgent
